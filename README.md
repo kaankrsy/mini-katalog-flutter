@@ -1,17 +1,14 @@
-# mini_katalog
+# Mini Katalog Uygulaması
 
-A new Flutter project.
+## Proje Tanımı
+Bu proje, Flutter eğitiminin bitirme çıktısı olarak geliştirilmiş basit ve modern bir e-ticaret katalog simülasyonudur. Projede temel widget yapısı, Navigator ile sayfa geçişleri, GridView ile dinamik listeleme ve sepet mantığını gösteren temel bir state güncellemesi uygulanmıştır.
 
-## Getting Started
+## Kullanılan Sürüm
+- Flutter SDK: 3.19.0 (Kendi sürümünüzü yazabilirsiniz)
+- Dart SDK
 
-This project is a starting point for a Flutter application.
-
-A few resources to get you started if this is your first Flutter project:
-
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Çalıştırma Adımları
+1. Bu repoyu bilgisayarınıza klonlayın: `git clone [Repo URL]`
+2. Terminalde proje dizinine gidin ve paketleri indirin: `flutter pub get`
+3. Bir emülatör veya fiziksel Android/iOS cihaz bağlayın.
+4. Uygulamayı başlatmak için terminalde şu komutu çalıştırın: `flutter run`
