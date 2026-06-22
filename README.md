@@ -4,8 +4,8 @@
 Bu proje, Flutter eğitiminin bitirme çıktısı olarak geliştirilmiş basit ve modern bir e-ticaret katalog simülasyonudur. Projede temel widget yapısı, Navigator ile sayfa geçişleri, GridView ile dinamik listeleme ve sepet mantığını gösteren temel bir state güncellemesi uygulanmıştır.
 
 ## Kullanılan Sürüm
-- Flutter SDK: 3.19.0 (Kendi sürümünüzü yazabilirsiniz)
-- Dart SDK
+- Flutter SDK: 3.44.2
+- Dart SDK: 3.12.2
 
 ## Çalıştırma Adımları
 1. Bu repoyu bilgisayarınıza klonlayın: `git clone [Repo URL]`
